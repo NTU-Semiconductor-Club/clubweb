@@ -1,0 +1,212 @@
+/* Shared inner pages keep the club's navy-and-gold visual identity. */
+#site-nav a[aria-current="page"] { color: var(--gold); }
+.footer-pages { display: flex; flex-wrap: wrap; gap: 26px; padding: 0 0 25px; font-size: 11px; color: var(--muted); }
+.footer-pages a:hover { color: var(--gold); }
+.content-fallback { font-size: 14px; line-height: 1.8; grid-column: 1 / -1; }
+.content-fallback a { text-decoration: underline; text-underline-offset: 4px; }
+.inner-page { background: var(--ink); }
+.page-intro { position: relative; isolation: isolate; overflow: clip; padding-top: 163px; padding-bottom: 65px; }
+.page-intro::before { content: ''; position: absolute; z-index: -1; pointer-events: none; width: 960px; height: 900px; right: -200px; top: -470px; background: url('assets/club-ribbon.svg') center / contain no-repeat; opacity: .35; transform: rotate(26deg); }
+.breadcrumb { display: flex; align-items: center; gap: 13px; font-size: 11px; color: #91a7ae; margin-bottom: 38px; }
+.breadcrumb a:hover { color: var(--gold); }
+.breadcrumb > span { color: #5d7784; }
+.page-intro h1 { font-size: clamp(55px, 6.3vw, 84px); line-height: 1.06; letter-spacing: -.045em; }
+.page-intro h1 em { color: var(--gold); }
+.page-lead { color: var(--muted); font-size: 16px; max-width: 540px; line-height: 1.8; margin-top: 25px; }
+.term-label { display: inline-block; color: var(--gold); font-size: 11px; letter-spacing: .07em; padding: 9px 15px; border: 1px solid #e7bc7b55; border-radius: 30px; margin-top: 24px; }
+.about-feature { display: grid; grid-template-columns: 1.2fr 1fr; gap: 7%; align-items: center; padding-top: 35px; padding-bottom: 70px; }
+.about-feature figure .photo-button { aspect-ratio: 16 / 9; border-radius: 4px; }
+.about-feature figure img { object-position: center bottom; }
+.about-feature figcaption { color: #9fb5bd; font-size: 10px; margin-top: 15px; }
+.about-feature .eyebrow { color: var(--gold); font-size: 9px; margin-bottom: 23px; }
+.about-feature h2 { font-size: clamp(29px, 3vw, 40px); line-height: 1.15; letter-spacing: -.035em; }
+.about-feature h2 em { color: #a3bac2; }
+.about-feature > div > p:not(.eyebrow) { color: var(--muted); font-size: 14px; line-height: 1.8; margin-top: 22px; }
+.about-feature .text-link { margin-top: 26px; font-size: 12px; }
+.page-about .explore { padding-top: 65px; padding-bottom: 90px; }
+.page-cta { display: flex; justify-content: space-between; align-items: center; gap: 35px; padding-block: 45px 65px; border-top: 1px solid var(--line); }
+.page-cta h2 { font-size: 32px; line-height: 1.2; letter-spacing: -.035em; }
+.page-cta .button { flex-shrink: 0; }
+.events-next { display: flex; align-items: center; justify-content: space-between; gap: 35px; padding-block: 32px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.events-next .eyebrow { color: var(--gold); font-size: 10px; margin-bottom: 11px; }
+.events-next h2 { font-size: 25px; line-height: 1.4; letter-spacing: -.025em; }
+.events-next > div:last-child { display: flex; align-items: center; gap: 30px; }
+.event-archive { padding-block: 75px 70px; }
+.archive-heading { display: flex; justify-content: space-between; align-items: center; gap: 30px; margin-bottom: 28px; }
+.archive-heading h2 { font-size: 31px; letter-spacing: -.035em; line-height: 1.2; }
+.archive-heading > p { color: #91a7ae; font-size: 11px; }
+.event-filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 35px; }
+.event-filters button { background: transparent; border: 1px solid #aec2c540; color: var(--muted); border-radius: 30px; padding: 10px 17px; font-size: 11px; transition: background .2s, border-color .2s, color .2s; }
+.event-filters button:hover { border-color: var(--gold); color: var(--gold); }
+.event-filters button[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+.event-row { display: grid; grid-template-columns: 80px 220px 1fr; gap: 35px; align-items: start; padding-block: 35px; border-top: 1px solid var(--line); }
+.event-date { padding-top: 3px; }
+.event-date strong { display: block; font-size: 43px; font-weight: 400; line-height: 1; color: #c5d4d8; letter-spacing: -.05em; }
+.event-date span { display: block; font-size: 10px; line-height: 1.6; color: #91a7ae; margin-top: 11px; }
+.event-thumbnail { aspect-ratio: 4 / 3; width: 100%; border-radius: 3px; overflow: hidden; background: #173745; }
+.event-thumbnail img { height: 100%; object-fit: cover; }
+.event-thumbnail-type { background: url('assets/club-ribbon.svg') 60% 50% / 450px auto, #122e3d; display: flex; align-items: end; padding: 22px; }
+.event-thumbnail-type > span { font-family: var(--serif); font-style: italic; font-size: 26px; color: var(--gold); line-height: 1.2; max-width: 130px; }
+.event-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 13px; color: #9cb1ba; font-size: 9px; letter-spacing: .04em; text-transform: uppercase; margin-bottom: 13px; }
+.event-meta > span:last-child { border-left: 1px solid #aec2c54d; padding-left: 13px; color: var(--gold); }
+.event-body h3 { font-size: 26px; line-height: 1.25; letter-spacing: -.035em; max-width: 610px; }
+.event-body h3 a:hover { color: var(--gold); }
+.event-summary { font-size: 13px; line-height: 1.8; color: var(--muted); margin-top: 14px; max-width: 610px; }
+.event-body .text-link { font-size: 11px; margin-top: 21px; }
+.committee-section { padding-top: 12px; padding-bottom: 65px; }
+.committee-section .archive-heading { margin-bottom: 40px; }
+.committee-section .archive-heading .text-link { color: var(--muted); font-size: 11px; }
+.committee-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 45px 30px; }
+.committee-card .photo-button { aspect-ratio: 4 / 5; border-radius: 3px; }
+.committee-card h3 { font-size: 28px; line-height: 1.2; letter-spacing: -.03em; margin-top: 20px; }
+.committee-card > p { font-size: 12px; color: var(--muted); margin-top: 7px; line-height: 1.6; }
+.committee-source { font-size: 11px; color: #91a7ae; margin-top: 40px; line-height: 1.8; }
+.contact-grid { display: grid; grid-template-columns: 1.15fr 1fr; column-gap: 8%; padding-top: 12px; padding-bottom: 80px; }
+.contact-email { grid-row: span 3; position: relative; display: flex; flex-direction: column; align-items: start; justify-content: center; padding: 40px; border-radius: 6px; background: var(--paper); color: var(--ink); transition: background .25s; }
+.contact-email:hover { background: #f7e7cd; }
+.contact-email .eyebrow { color: #657277; font-size: 9px; }
+.contact-email h2 { font-size: 47px; margin-top: 30px; }
+.contact-email > p { font-size: 14px; color: #607077; max-width: 330px; margin-top: 22px; }
+.contact-address { display: block; font-size: 23px; font-weight: 500; letter-spacing: -.04em; margin-top: 38px; line-height: 1.4; overflow-wrap: anywhere; }
+.contact-arrow { position: absolute; right: 30px; top: 25px; font-size: 28px; }
+.contact-channel { display: flex; justify-content: space-between; align-items: center; gap: 25px; padding: 25px 0; border-bottom: 1px solid var(--line); }
+.contact-channel:first-of-type { border-top: 1px solid var(--line); }
+.contact-channel small { display: block; font-size: 10px; color: #91a7ae; letter-spacing: .015em; }
+.contact-channel strong { display: block; font-size: 28px; font-weight: 450; letter-spacing: -.035em; line-height: 1.2; margin-top: 12px; }
+.contact-channel > span > span { display: block; font-size: 12px; color: var(--muted); margin-top: 10px; }
+.contact-channel > span:last-child { font-size: 25px; color: var(--gold); transition: transform .25s; }
+.contact-channel:hover > span:last-child { transform: translate(4px,-4px); }
+.contact-faq { display: grid; grid-template-columns: 1fr 1fr; gap: 12%; padding-block: 45px 80px; border-top: 1px solid var(--line); align-items: start; }
+.contact-faq > div > .eyebrow { color: var(--gold); font-size: 10px; margin-bottom: 22px; }
+.contact-faq h2 { font-size: 46px; }
+.contact-faq > div > p:not(.eyebrow) { color: var(--muted); font-size: 14px; line-height: 1.8; max-width: 340px; margin-top: 25px; }
+
+@media (max-width: 1100px) {
+  .page-intro h1 { font-size: 70px; }
+  .about-feature { gap: 6%; grid-template-columns: 1.1fr 1fr; }
+  .about-feature h2 { font-size: 31px; }
+  .about-feature > div > p:not(.eyebrow) { font-size: 13px; }
+  .event-row { grid-template-columns: 65px 175px 1fr; gap: 26px; }
+  .event-body h3 { font-size: 23px; }
+  .contact-grid { column-gap: 6%; }
+  .contact-email { padding: 32px; }
+  .contact-address { font-size: 20px; }
+}
+@media (max-width: 860px) {
+  .page-intro { padding-top: 140px; padding-bottom: 52px; }
+  .page-intro h1 { font-size: 62px; }
+  .page-lead { font-size: 14px; max-width: 475px; }
+  .breadcrumb { margin-bottom: 30px; font-size: 10px; }
+  .about-feature { grid-template-columns: 1fr; gap: 36px; padding-top: 15px; padding-bottom: 45px; }
+  .about-feature h2 { font-size: 37px; }
+  .about-feature > div > p:not(.eyebrow) { max-width: 600px; }
+  .about-feature .text-link { font-size: 12px; }
+  .page-about .explore { padding-top: 50px; padding-bottom: 65px; }
+  .page-cta h2 { font-size: 26px; }
+  .page-cta { padding-bottom: 50px; }
+  .events-next { gap: 25px; }
+  .events-next h2 { font-size: 21px; }
+  .events-next > div:last-child { flex-direction: column; gap: 17px; align-items: start; }
+  .event-archive { padding-block: 55px; }
+  .event-row { grid-template-columns: 52px 145px 1fr; gap: 20px; padding-block: 28px; }
+  .event-date strong { font-size: 37px; }
+  .event-date span { font-size: 9px; }
+  .event-thumbnail { aspect-ratio: 1; }
+  .event-thumbnail-type { padding: 16px; }
+  .event-thumbnail-type > span { font-size: 22px; }
+  .event-meta { font-size: 8px; gap: 9px; margin-bottom: 11px; }
+  .event-meta > span:last-child { padding-left: 9px; }
+  .event-body h3 { font-size: 21px; }
+  .event-summary { font-size: 12px; line-height: 1.7; }
+  .event-body .text-link { font-size: 10px; margin-top: 15px; }
+  .committee-grid { gap: 32px 21px; }
+  .committee-card h3 { font-size: 25px; margin-top: 16px; }
+  .committee-card > p { font-size: 11px; }
+  .committee-section .archive-heading { margin-bottom: 30px; }
+  .archive-heading h2 { font-size: 28px; }
+  .contact-grid { column-gap: 7%; }
+  .contact-email { padding: 25px; }
+  .contact-email h2 { font-size: 39px; }
+  .contact-email > p { font-size: 13px; }
+  .contact-address { font-size: 19px; }
+  .contact-channel strong { font-size: 25px; }
+  .contact-channel small { font-size: 9px; }
+  .contact-channel > span > span { font-size: 10px; }
+  .contact-faq { gap: 9%; padding-block: 40px 60px; }
+  .contact-faq h2 { font-size: 39px; }
+  .contact-faq > div > p:not(.eyebrow) { font-size: 13px; }
+}
+@media (max-width: 600px) {
+  .footer-pages { gap: 18px; font-size: 10px; padding-bottom: 24px; }
+  .page-intro { padding-top: 130px; padding-bottom: 43px; }
+  .page-intro::before { right: -450px; top: -490px; opacity: .23; }
+  .breadcrumb { font-size: 9px; margin-bottom: 29px; }
+  .page-intro h1 { font-size: 49px; line-height: 1.1; }
+  .page-lead { font-size: 13px; line-height: 1.8; margin-top: 22px; max-width: 350px; }
+  .term-label { font-size: 10px; margin-top: 21px; padding: 8px 13px; }
+  .about-feature { gap: 29px; padding-top: 4px; padding-bottom: 35px; }
+  .about-feature figcaption { font-size: 9px; margin-top: 12px; }
+  .about-feature .eyebrow { font-size: 8px; margin-bottom: 19px; }
+  .about-feature h2 { font-size: 32px; }
+  .about-feature > div > p:not(.eyebrow) { font-size: 13px; margin-top: 19px; }
+  .about-feature .text-link { font-size: 11px; gap: 16px; }
+  .page-about .explore { padding-top: 35px; padding-bottom: 48px; }
+  .page-cta { flex-direction: column; align-items: start; gap: 24px; padding-block: 34px 45px; }
+  .page-cta h2 { font-size: 26px; }
+  .events-next { display: block; padding-block: 25px; }
+  .events-next .eyebrow { font-size: 9px; }
+  .events-next h2 { font-size: 22px; }
+  .events-next > div:last-child { flex-direction: row; align-items: center; gap: 25px; margin-top: 24px; }
+  .event-archive { padding-block: 45px; }
+  .archive-heading { gap: 15px; margin-bottom: 25px; }
+  .archive-heading h2 { font-size: 26px; }
+  .archive-heading > p { font-size: 9px; white-space: nowrap; }
+  .event-filters { gap: 8px; margin-bottom: 24px; }
+  .event-filters button { font-size: 10px; padding: 9px 13px; }
+  .event-row { grid-template-columns: 45px 1fr; gap: 18px; padding-block: 26px; }
+  .event-date { grid-column: 1; grid-row: 1; padding-top: 2px; }
+  .event-date strong { font-size: 35px; }
+  .event-date span { font-size: 9px; line-height: 1.5; margin-top: 9px; }
+  .event-thumbnail { grid-column: 2; grid-row: 1; aspect-ratio: 1.65; }
+  .event-thumbnail-type { min-height: 112px; padding: 20px; }
+  .event-thumbnail-type > span { font-size: 25px; }
+  .event-body { grid-column: 2; }
+  .event-meta { font-size: 8px; gap: 8px; margin-top: 0; }
+  .event-meta > span:last-child { padding-left: 8px; }
+  .event-body h3 { font-size: 22px; }
+  .event-summary { font-size: 12px; line-height: 1.8; margin-top: 13px; }
+  .event-body .text-link { font-size: 10px; margin-top: 15px; }
+  .committee-section { padding-top: 6px; padding-bottom: 40px; }
+  .committee-section .archive-heading { align-items: start; flex-direction: column; gap: 18px; margin-bottom: 28px; }
+  .committee-section .archive-heading .text-link { font-size: 10px; }
+  .committee-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 28px 16px; }
+  .committee-card .photo-expand { width: 25px; height: 25px; font-size: 13px; right: 8px; top: 8px; }
+  .committee-card h3 { font-size: 24px; margin-top: 14px; }
+  .committee-card > p { font-size: 10px; line-height: 1.7; margin-top: 5px; }
+  .committee-source { font-size: 10px; margin-top: 31px; line-height: 1.8; }
+  .contact-grid { display: block; padding-top: 0; padding-bottom: 45px; }
+  .contact-email { display: block; padding: 30px 25px; margin-bottom: 18px; }
+  .contact-email h2 { font-size: 42px; margin-top: 27px; }
+  .contact-email > p { font-size: 13px; margin-top: 19px; max-width: 280px; }
+  .contact-address { font-size: 20px; line-height: 1.5; margin-top: 28px; }
+  .contact-arrow { top: 24px; right: 22px; font-size: 24px; }
+  .contact-channel { padding-block: 24px; gap: 18px; }
+  .contact-channel strong { font-size: 27px; }
+  .contact-channel small { font-size: 9px; }
+  .contact-channel > span > span { font-size: 11px; }
+  .contact-faq { grid-template-columns: 1fr; gap: 35px; padding-block: 35px 45px; }
+  .contact-faq > div > .eyebrow { font-size: 9px; margin-bottom: 20px; }
+  .contact-faq h2 { font-size: 40px; }
+  .contact-faq > div > p:not(.eyebrow) { font-size: 13px; margin-top: 22px; }
+}
+@media (max-width: 360px) {
+  .page-intro h1 { font-size: 43px; }
+  .about-feature h2 { font-size: 28px; }
+  .committee-grid { gap: 25px 13px; }
+  .committee-card h3 { font-size: 22px; }
+  .committee-card > p { font-size: 9px; }
+  .contact-address { font-size: 18px; }
+  .event-row { grid-template-columns: 37px 1fr; gap: 14px; }
+  .event-body h3 { font-size: 20px; }
+  .event-filters button { font-size: 9px; padding-inline: 11px; }
+}

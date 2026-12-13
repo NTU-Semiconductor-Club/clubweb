@@ -1,0 +1,28 @@
+/* Photo framing only. The existing background, ribbon artwork and motion are unchanged. */
+.hero-main-photo { width: 430px; max-width: 94%; }
+.hero-main-photo .photo-button { aspect-ratio: 16 / 9; }
+.hero-main-photo img { object-position: center; }
+.hero-detail-photo { width: 245px; }
+.hero-detail-photo .photo-button { aspect-ratio: 4 / 3; }
+.hero-detail-photo img { object-position: center; }
+.hero-detail-photo figcaption { font-size: 19px; }
+.people-group img { object-position: 50% 55%; }
+.about-feature figure img { object-position: 50% 100%; }
+@media (max-width: 1100px) {
+  .hero-main-photo { width: 330px; }
+  .hero-detail-photo { width: 210px; }
+}
+@media (max-width: 860px) {
+  .hero-main-photo { width: 280px; }
+  .hero-detail-photo { width: 180px; }
+}
+@media (max-width: 600px) {
+  .hero-visual { height: 360px; }
+  .hero-main-photo { width: 84%; max-width: 380px; right: 4px; }
+  .hero-detail-photo { width: 52%; max-width: 225px; left: 4px; bottom: 0; }
+  .hero-detail-photo figcaption { font-size: 18px; }
+}
+@media (max-width: 360px) {
+  .hero-visual { height: 320px; }
+  .hero-detail-photo figcaption { font-size: 16px; }
+}

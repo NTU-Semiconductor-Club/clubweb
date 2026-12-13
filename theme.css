@@ -1,0 +1,62 @@
+/* Original midnight art direction. Add ?background=ribbon to compare the previous look. */
+html[data-background="midnight"] {
+  --ink:#0a131d;
+  --deep:#070f18;
+  --text:#edf0eb;
+  --muted:#aebcc7;
+  --gold:#dfb77e;
+  --line:rgba(184,206,223,.14);
+}
+html[data-background="midnight"] .opening {
+  background:radial-gradient(ellipse at 93% 23%,#233c4d44 0,transparent 58%),linear-gradient(116deg,#080f18 5%,#0c1926 66%,#112737 100%);
+}
+html[data-background="midnight"] .ribbon-art {
+  inset:-165px -110px auto 13%;
+  height:1340px;
+  background:url('assets/night-arc.svg') center top / cover no-repeat;
+  opacity:.9;
+  animation:night-drift 26s ease-in-out infinite alternate;
+  transform-origin:80% 30%;
+}
+html[data-background="midnight"] .fine-grain { opacity:.03; }
+html[data-background="midnight"] .explore::before { display:none; }
+html[data-background="midnight"] .people {
+  background:radial-gradient(ellipse at 30% 60%,#1f38454d,transparent 70%);
+}
+html[data-background="midnight"] .people::before {
+  border-color:#a7c3d014;
+  box-shadow:none;
+  top:16%;left:-75%;width:125%;height:140%;
+}
+html[data-background="midnight"] .join-lines {
+  background-image:url('assets/night-arc.svg');
+  opacity:.48;
+}
+html[data-background="midnight"] .page-intro::before {
+  background-image:url('assets/night-arc.svg');
+  opacity:.8;
+  top:-385px;
+  right:-120px;
+  transform:rotate(4deg);
+}
+html[data-background="midnight"] .event-thumbnail-type {
+  background-image:url('assets/night-arc.svg');
+  background-color:#112534;
+}
+html[data-background="midnight"] .site-header.is-scrolled { background:#0a131df2; }
+html[data-background="midnight"] .about h2 span { color:#8ea7b7; }
+html[data-background="midnight"] .photo-button { background:#172a38; }
+@keyframes night-drift {
+  from { transform:translate3d(-7px,-5px,0) scale(1); }
+  to { transform:translate3d(9px,10px,0) scale(1.025); }
+}
+@media(max-width:860px){
+  html[data-background="midnight"] #site-nav { background:#0c1b2bf5; }
+  html[data-background="midnight"] .ribbon-art { inset:-40px -35% auto -10%;height:1150px; }
+}
+@media(max-width:600px){
+  html[data-background="midnight"] .opening { background:radial-gradient(ellipse at 100% 40%,#203f544d,transparent 68%),#0a1520; }
+  html[data-background="midnight"] .ribbon-art { inset:160px -115% auto -120%;height:1000px;opacity:.85; }
+  html[data-background="midnight"] .page-intro::before { top:-445px;right:-340px;opacity:.55; }
+}
+@media(prefers-reduced-motion:reduce){html[data-background="midnight"] .ribbon-art{animation:none;transform:none}}
