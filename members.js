@@ -27,37 +27,16 @@ for (const archivedMember of directoryData.committee?.members || []) {
     name: displayName,
     role: displayRole,
     group,
-    image: member?.image || archivedMember.image,
-    position: member?.image ? member.position : archivedMember.position,
   });
 }
 
 let activeMemberFilter = 'all';
 
-function createMemberFrame({ name, role, image, position }) {
-  if (!image) {
-    const frame = document.createElement('div');
-    frame.className = 'member-frame';
-    frame.setAttribute('aria-hidden', 'true');
-    return frame;
-  }
-
-  const button = document.createElement('button');
-  button.type = 'button';
-  button.className = 'member-frame member-photo-button';
-  button.dataset.photo = image;
-  button.dataset.caption = [name, role].filter(Boolean).join(' · ');
-  button.setAttribute('aria-label', 'View photograph of ' + name);
-  button.setAttribute('aria-haspopup', 'dialog');
-  const photo = document.createElement('img');
-  photo.src = image;
-  photo.alt = name;
-  photo.loading = 'lazy';
-  photo.width = 640;
-  photo.height = 800;
-  if (position) photo.style.objectPosition = position;
-  button.append(photo);
-  return button;
+function createMemberFrame() {
+  const frame = document.createElement('div');
+  frame.className = 'member-frame';
+  frame.setAttribute('aria-hidden', 'true');
+  return frame;
 }
 
 function renderMemberDirectory() {
@@ -74,8 +53,7 @@ function renderMemberDirectory() {
   memberList.hidden = matches.length === 0;
   emptyMembers.hidden = matches.length !== 0;
 
-  memberList.replaceChildren(...matches.map(person => {
-    const { name, role } = person;
+  memberList.replaceChildren(...matches.map(({ name, role }) => {
     const entry = document.createElement('li');
     const caption = document.createElement('div');
     caption.className = 'member-caption';
@@ -89,7 +67,7 @@ function renderMemberDirectory() {
       roleLabel.textContent = role;
       caption.append(roleLabel);
     }
-    entry.append(createMemberFrame(person), caption);
+    entry.append(createMemberFrame(), caption);
     return entry;
   }));
 }
