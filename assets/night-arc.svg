@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1300" fill="none">
+  <defs>
+    <linearGradient id="surface" x1="640" y1="190" x2="1540" y2="1010" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#426079" stop-opacity=".23"/>
+      <stop offset=".37" stop-color="#2b475f" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#091420" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="790" y1="0" x2="1250" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9bb2c4" stop-opacity="0"/>
+      <stop offset=".32" stop-color="#9bb2c4" stop-opacity=".12"/>
+      <stop offset=".68" stop-color="#c5ad86" stop-opacity=".37"/>
+      <stop offset="1" stop-color="#c5ad86" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0" cy="0" r="1" gradientTransform="translate(1420 390) rotate(143) scale(900 630)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#718d9e" stop-opacity=".095"/>
+      <stop offset="1" stop-color="#718d9e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M1100-170C780 3 614 240 656 508C708 847 1138 1105 1760 1026L1780-170Z" fill="url(#surface)"/>
+  <path d="M1100-170C780 3 614 240 656 508C708 847 1138 1105 1760 1026" stroke="url(#edge)" stroke-width="1.2"/>
+  <path fill="url(#light)" d="M0 0h1600v1300H0z"/>
+</svg>
